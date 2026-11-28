@@ -1,0 +1,120 @@
+/* =========================================
+   1. المتغيرات اللونية (الأزرق مع الأبيض)
+   ========================================= */
+:root {
+  --brand-blue: #0d6efd;
+  --brand-blue-dark: #0a58ca;
+  --bg-main: #ffffff;
+  --bg-alt: #f4f8ff;       /* أزرق ثلجي خفيف جداً */
+  --card-bg: #ffffff;
+  --navbar-bg: rgba(255, 255, 255, 0.92);
+  --border-color: #dbe7ff;
+}
+
+[data-bs-theme="dark"] {
+  --brand-blue: #3b82f6;
+  --brand-blue-dark: #60a5fa;
+  --bg-main: #0b1324;      /* أزرق ليلي عميق */
+  --bg-alt: #101b33;       /* أزرق داكن للأقسام المتبادلة */
+  --card-bg: #152342;      /* خلفية البطاقات */
+  --navbar-bg: rgba(11, 19, 36, 0.92);
+  --border-color: #22355e;
+}
+
+/* =========================================
+   2. التنسيقات العامة والخطوط
+   ========================================= */
+body {
+  font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+  background-color: var(--bg-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  scroll-behavior: smooth;
+}
+
+html[lang="ar"] body {
+  font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+}
+
+.section-alt {
+  background-color: var(--bg-alt);
+}
+
+/* =========================================
+   3. شريط التنقل (Navbar)
+   ========================================= */
+.custom-navbar {
+  background-color: var(--navbar-bg);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--brand-blue) !important;
+}
+
+/* =========================================
+   4. القسم الرئيسي والصورة الشخصية
+   ========================================= */
+.hero-section {
+  background: radial-gradient(circle at top right, rgba(13, 110, 253, 0.08), transparent 55%);
+}
+
+.profile-frame {
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  padding: 8px;
+  background: linear-gradient(135deg, #0d6efd, #6ea8fe);
+  box-shadow: 0 18px 38px rgba(13, 110, 253, 0.22);
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 50%;
+  border: 4px solid var(--bg-main);
+}
+
+/* =========================================
+   5. البطاقات والأيقونات
+   ========================================= */
+.custom-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skill-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(13, 110, 253, 0.14) !important;
+}
+
+.icon-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: rgba(13, 110, 253, 0.12);
+  color: var(--brand-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.stat-box {
+  background-color: var(--bg-alt);
+  border: 1px solid var(--border-color);
+}

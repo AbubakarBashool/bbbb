@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Personal portfolio website of Abubakar Mohammed Bashool, an Information Technology student.">
+    <title>Abubakar Mohammed Bashool | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link id="bootstrap-css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--  NAVBAR  -->
+    <nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                ABUBAKAR<span class="text-primary">BASHOOL</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-en="About Me" data-ar="نبذة عني">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education" data-en="Education" data-ar="التعليم">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- أزرار تبديل الثيم واللغة -->
+                <div class="d-flex align-items-center gap-2">
+                    <button type="button" id="theme-toggle"
+                        class="btn btn-outline-primary btn-sm rounded-pill px-3 d-flex align-items-center gap-1">
+                        <i class="bi bi-moon-stars-fill" id="theme-icon"></i>
+                        <span id="theme-text" data-en="Dark Mode" data-ar="الوضع الليلي">Dark Mode</span>
+                    </button>
+
+                    <button type="button" id="lang-toggle"
+                        class="btn btn-primary btn-sm rounded-pill px-3 d-flex align-items-center gap-1">
+                        <i class="bi bi-translate"></i>
+                        <span id="lang-text" data-en="العربية" data-ar="English">العربية</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!--  HERO SECTION -->
+    <section id="home" class="hero-section py-5">
+        <div class="container py-lg-4">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7">
+                    <span
+                        class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill px-3 py-2 mb-3 fw-semibold"
+                        data-en="PERSONAL PORTFOLIO" data-ar="ملف الأعمال الشخصي">
+                        PERSONAL PORTFOLIO
+                    </span>
+
+                    <h1 class="display-5 fw-bold mb-3">
+                        <span data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</span>
+                        <span class="text-primary d-block mt-1" data-en="Abubakar Mohammed Bashool"
+                            data-ar="أبوبكر محمد باشول">
+                            Abubakar Mohammed Bashool
+                        </span>
+                    </h1>
+
+                    <h2 class="h4 text-secondary fw-semibold mb-3" data-en="Information Technology Student — Level 3"
+                        data-ar="طالب تقنية معلومات — المستوى الثالث">
+                        Information Technology Student — Level 3
+                    </h2>
+
+                    <p class="lead text-muted mb-4"
+                        data-en="Passionate about building clean web applications, designing relational databases, and configuring computer networks to solve practical problems."
+                        data-ar="شغوف ببناء تطبيقات الويب الحديثة، وتصميم قواعد البيانات، وإدارة شبكات الحاسوب لحل المشكلات التقنية بأسلوب عملي ومنظم.">
+                        Passionate about building clean web applications, designing relational databases, and
+                        configuring computer networks to solve practical problems.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-4 shadow-sm"
+                            data-en="Explore Projects" data-ar="استكشف مشاريعي">
+                            Explore Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg rounded-pill px-4" data-en="Contact Me"
+                            data-ar="تواصل معي">
+                            Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 text-center">
+                    <div class="profile-frame mx-auto">
+                        <img src="IMG-20250606-WA0019.jpg" alt="Abubakar Mohammed Bashool"
+                            class="img-fluid profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  ABOUT SECTION  -->
+    <section id="about" class="py-5 section-alt">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-primary fw-bold text-uppercase small" data-en="GET TO KNOW ME" data-ar="تعرف عليّ">GET
+                    TO KNOW ME</span>
+                <h2 class="fw-bold mt-1" data-en="About Me" data-ar="نبذة عني">About Me</h2>
+            </div>
+
+            <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 custom-card">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-8">
+                        <p class="fs-5 mb-3"
+                            data-en="My name is Abubakar Mohammed Bashool. I am a third-level Information Technology student at Al-Arab University, focusing on software engineering, web development, databases, and network administration."
+                            data-ar="اسمي أبوبكر محمد باشول، طالب في المستوى الثالث بقسم تقنية المعلومات في جامعة العرب. أركز في دراستي وتدريبي العملي على هندسة البرمجيات، وتطوير الويب، وقواعد البيانات، وإدارة الشبكات.">
+                            My name is Abubakar Mohammed Bashool. I am a third-level Information Technology student at
+                            Al-Arab University, focusing on software engineering, web development, databases, and
+                            network administration.
+                        </p>
+                        <p class="text-muted mb-0"
+                            data-en="I believe continuous practice is the key to mastering technology. My goal is to grow into a versatile Full Stack Developer capable of delivering reliable and user-friendly digital solutions."
+                            data-ar="أؤمن بأن التطبيق العملي المستمر هو الأساس لإتقان التكنولوجيا. هدفي هو التطور كمطور شامل (Full Stack Developer) قادر على بناء حلول برمجية موثوقة وسهلة الاستخدام.">
+                            I believe continuous practice is the key to mastering technology. My goal is to grow into a
+                            versatile Full Stack Developer capable of delivering reliable and user-friendly digital
+                            solutions.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="row g-3 text-center">
+                            <div class="col-4 col-lg-12">
+                                <div class="stat-box p-3 rounded-3">
+                                    <h3 class="fw-bold text-primary mb-0">03</h3>
+                                    <small class="text-muted fw-semibold" data-en="Academic Level"
+                                        data-ar="المستوى الدراسي">Academic Level</small>
+                                </div>
+                            </div>
+                            <div class="col-4 col-lg-6">
+                                <div class="stat-box p-3 rounded-3">
+                                    <h3 class="fw-bold text-primary mb-0">IT</h3>
+                                    <small class="text-muted fw-semibold" data-en="Major" data-ar="التخصص">Major</small>
+                                </div>
+                            </div>
+                            <div class="col-4 col-lg-6">
+                                <div class="stat-box p-3 rounded-3">
+                                    <h3 class="fw-bold text-primary mb-0">+06</h3>
+                                    <small class="text-muted fw-semibold" data-en="Core Techs"
+                                        data-ar="تقنيات أساسية">Core Techs</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-primary fw-bold text-uppercase small" data-en="TECHNICAL STACK"
+                    data-ar="القدرات التقنية">TECHNICAL STACK</span>
+                <h2 class="fw-bold mt-1" data-en="My Skills" data-ar="مهاراتي التقنية">My Skills</h2>
+                <p class="text-muted" data-en="Technologies and tools I use to build and manage software systems."
+                    data-ar="التقنيات والأدوات التي أستخدمها في بناء وتطوير الأنظمة البرمجية.">
+                    Technologies and tools I use to build and manage software systems.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Skill 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card skill-hover">
+                        <div class="icon-badge mb-3"><i class="bi bi-filetype-html"></i></div>
+                        <h5 class="fw-bold">HTML5 &amp; CSS3</h5>
+                        <p class="text-muted small mb-0"
+                            data-en="Structuring semantic web pages and crafting modern responsive interfaces."
+                            data-ar="بناء هياكل صفحات الويب القياسية وتصميم واجهات متجاوبة وعصرية.">
+                            Structuring semantic web pages and crafting modern responsive interfaces.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card skill-hover">
+                        <div class="icon-badge mb-3"><i class="bi bi-bootstrap"></i></div>
+                        <h5 class="fw-bold">Bootstrap 5</h5>
+                        <p class="text-muted small mb-0"
+                            data-en="Rapid grid layouts, UI components, and mobile-first responsive design."
+                            data-ar="تصميم الشبكات المرنة والمكونات الجاهزة المتوافقة مع جميع أحجام الشاشات.">
+                            Rapid grid layouts, UI components, and mobile-first responsive design.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card skill-hover">
+                        <div class="icon-badge mb-3"><i class="bi bi-filetype-js"></i></div>
+                        <h5 class="fw-bold">JavaScript &amp; jQuery</h5>
+                        <p class="text-muted small mb-0"
+                            data-en="DOM manipulation, event handling, dynamic filtering, and form validation."
+                            data-ar="التحكم الديناميكي بالصفحة، معالجة الأحداث، الفلترة التفاعلية، والتحقق من النماذج.">
+                            DOM manipulation, event handling, dynamic filtering, and form validation.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card skill-hover">
+                        <div class="icon-badge mb-3"><i class="bi bi-code-square"></i></div>
+                        <h5 class="fw-bold">C# &amp; .NET</h5>
+                        <p class="text-muted small mb-0"
+                            data-en="Object-oriented programming and Windows Forms desktop applications."
+                            data-ar="البرمجة كائنية التوجه وبناء تطبيقات سطح المكتب باستخدام Windows Forms.">
+                            Object-oriented programming and Windows Forms desktop applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card skill-hover">
+                        <div class="icon-badge mb-3"><i class="bi bi-database"></i></div>
+                        <h5 class="fw-bold">SQL Server</h5>
+                        <p class="text-muted small mb-0"
+                            data-en="Designing relational schemas, writing SQL queries, and database integration."
+                            data-ar="تصميم الجداول العلائقية، وكتابة استعلامات SQL، وربط قواعد البيانات بالتطبيقات.">
+                            Designing relational schemas, writing SQL queries, and database integration.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card skill-hover">
+                        <div class="icon-badge mb-3"><i class="bi bi-router"></i></div>
+                        <h5 class="fw-bold" data-en="Computer Networks" data-ar="شبكات الحاسوب">Computer Networks</h5>
+                        <p class="text-muted small mb-0"
+                            data-en="IP addressing, routing, switching, and MikroTik router management."
+                            data-ar="عنونة الشبكات، التوجيه والتبديل، وإدارة أجهزة التوجيه MikroTik.">
+                            IP addressing, routing, switching, and MikroTik router management.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skill 7 -->
+                <div class="col-md-12 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card skill-hover">
+                        <div class="icon-badge mb-3"><i class="bi bi-git"></i></div>
+                        <h5 class="fw-bold">Git, GitHub &amp; VS</h5>
+                        <p class="text-muted small mb-0"
+                            data-en="Version control, project deployment, and debugging in Visual Studio."
+                            data-ar="إدارة نسخ الأكواد البرمجية، نشر المشاريع، وتطويرها عبر Visual Studio.">
+                            Version control, project deployment, and debugging in Visual Studio.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  PROJECTS SECTION  -->
+    <section id="projects" class="py-5 section-alt">
+        <div class="container">
+            <div class="text-center mb-4">
+                <span class="text-primary fw-bold text-uppercase small" data-en="MY WORK" data-ar="أعمالي التطبيقية">MY
+                    WORK</span>
+                <h2 class="fw-bold mt-1" data-en="Featured Projects" data-ar="المشاريع البرمجية">Featured Projects</h2>
+                <p class="text-muted" data-en="Filter projects by specialization or view technical details."
+                    data-ar="قم بتصفية المشاريع حسب التخصص أو استعرض التفاصيل التقنية لكل مشروع.">
+                    Filter projects by specialization or view technical details.
+                </p>
+            </div>
+
+            <!-- أزرار الفلترة حسب التخصص -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+                <button type="button" class="btn btn-primary rounded-pill px-4 filter-btn active" data-filter="all"
+                    data-en="All Projects" data-ar="جميع المشاريع">All Projects</button>
+                <button type="button" class="btn btn-outline-primary rounded-pill px-4 filter-btn" data-filter="web"
+                    data-en="Web Development" data-ar="تطوير الويب">Web Development</button>
+                <button type="button" class="btn btn-outline-primary rounded-pill px-4 filter-btn" data-filter="desktop"
+                    data-en="Desktop &amp; Database" data-ar="سطح المكتب وقواعد البيانات">Desktop &amp;
+                    Database</button>
+                <button type="button" class="btn btn-outline-primary rounded-pill px-4 filter-btn"
+                    data-filter="networks" data-en="Networks" data-ar="الشبكات">Networks</button>
+            </div>
+
+            <!-- شبكة المشاريع -->
+            <div class="row g-4" id="projects-container">
+                <!-- مشروع 1: ويب -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="web">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2"
+                                data-en="Web Development" data-ar="تطوير الويب">Web Development</span>
+                        </div>
+                        <h4 class="fw-bold" data-en="Personal Portfolio Website" data-ar="موقع الملف الشخصي التفاعلي">
+                            Personal Portfolio Website
+                        </h4>
+                        <p class="text-muted flex-grow-1"
+                            data-en="A responsive bilingual student portfolio featuring theme switching, dynamic filtering, and form validation."
+                            data-ar="موقع شخصي متجاوب ثنائي اللغة يدعم تبديل المظهر، الفلترة التفاعلية، والتحقق الفوري من النماذج.">
+                            A responsive bilingual student portfolio featuring theme switching, dynamic filtering, and
+                            form validation.
+                        </p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge bg-secondary-subtle text-body">HTML5</span>
+                            <span class="badge bg-secondary-subtle text-body">Bootstrap 5</span>
+                            <span class="badge bg-secondary-subtle text-body">jQuery</span>
+                        </div>
+                        <button type="button" class="btn btn-outline-primary w-100 rounded-pill" data-bs-toggle="modal"
+                            data-bs-target="#modalProject1" data-en="View Details" data-ar="عرض التفاصيل">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- مشروع 2: سطح المكتب وقواعد البيانات -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="desktop">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2"
+                                data-en="Desktop &amp; Database" data-ar="سطح المكتب وقواعد البيانات">Desktop &amp;
+                                Database</span>
+                        </div>
+                        <h4 class="fw-bold" data-en="Student Records Manager" data-ar="نظام إدارة سجلات الطلاب">
+                            Student Records Manager
+                        </h4>
+                        <p class="text-muted flex-grow-1"
+                            data-en="A C# Windows Forms desktop system integrated with SQL Server to manage student enrollment and grades."
+                            data-ar="نظام سطح مكتب مبني بلغة C# ومتصل بقاعدة بيانات SQL Server لإدارة بيانات الطلاب والدرجات.">
+                            A C# Windows Forms desktop system integrated with SQL Server to manage student enrollment
+                            and grades.
+                        </p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge bg-secondary-subtle text-body">C#</span>
+                            <span class="badge bg-secondary-subtle text-body">WinForms</span>
+                            <span class="badge bg-secondary-subtle text-body">SQL Server</span>
+                        </div>
+                        <button type="button" class="btn btn-outline-primary w-100 rounded-pill" data-bs-toggle="modal"
+                            data-bs-target="#modalProject2" data-en="View Details" data-ar="عرض التفاصيل">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- مشروع 3: الشبكات -->
+                <div class="col-md-6 col-lg-4 project-card-col" data-category="networks">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 p-4 custom-card d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2" data-en="Networks"
+                                data-ar="الشبكات">Networks</span>
+                        </div>
+                        <h4 class="fw-bold" data-en="Enterprise Network Simulation"
+                            data-ar="محاكاة شبكة مؤسسية متكاملة">
+                            Enterprise Network Simulation
+                        </h4>
+                        <p class="text-muted flex-grow-1"
+                            data-en="Practical lab configuring VLANs, static/dynamic routing, and MikroTik Winbox bandwidth management."
+                            data-ar="مختبر عملي لإعداد الشبكات الافتراضية VLANs والتوجيه وإدارة الشبكة عبر MikroTik Winbox.">
+                            Practical lab configuring VLANs, static/dynamic routing, and MikroTik Winbox bandwidth
+                            management.
+                        </p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge bg-secondary-subtle text-body">Routing</span>
+                            <span class="badge bg-secondary-subtle text-body">VLANs</span>
+                            <span class="badge bg-secondary-subtle text-body">MikroTik</span>
+                        </div>
+                        <button type="button" class="btn btn-outline-primary w-100 rounded-pill" data-bs-toggle="modal"
+                            data-bs-target="#modalProject3" data-en="View Details" data-ar="عرض التفاصيل">
+                            View Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="text-primary fw-bold text-uppercase small" data-en="ACADEMIC BACKGROUND"
+                    data-ar="المسيرة التعليمية">ACADEMIC BACKGROUND</span>
+                <h2 class="fw-bold mt-1" data-en="Education &amp; Languages" data-ar="التعليم واللغات">Education &amp;
+                    Languages</h2>
+            </div>
+
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden custom-card mb-4">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead class="table-primary">
+                            <tr>
+                                <th class="py-3 px-4" data-en="Institution" data-ar="المؤسسة التعليمية">Institution</th>
+                                <th class="py-3 px-4" data-en="Qualification" data-ar="المؤهل العلمي">Qualification</th>
+                                <th class="py-3 px-4" data-en="Major" data-ar="التخصص">Major</th>
+                                <th class="py-3 px-4" data-en="Status" data-ar="الحالة">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-3 px-4 fw-semibold" data-en="Al-Arab University" data-ar="جامعة العرب">
+                                    Al-Arab University</td>
+                                <td class="py-3 px-4" data-en="Bachelor's Degree (In Progress)"
+                                    data-ar="درجة البكالوريوس (قيد الدراسة)">Bachelor's Degree (In Progress)</td>
+                                <td class="py-3 px-4" data-en="Information Technology" data-ar="تقنية المعلومات">
+                                    Information Technology</td>
+                                <td class="py-3 px-4"><span class="badge bg-primary rounded-pill" data-en="Level 3"
+                                        data-ar="المستوى الثالث">Level 3</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 fw-semibold" data-en="Al-Masmoum Secondary School"
+                                    data-ar="ثانوية المصموم">Al-Masmoum Secondary School</td>
+                                <td class="py-3 px-4" data-en="High School Certificate" data-ar="شهادة الثانوية العامة">
+                                    High School Certificate</td>
+                                <td class="py-3 px-4" data-en="Scientific Section" data-ar="القسم العلمي">Scientific
+                                    Section</td>
+                                <td class="py-3 px-4"><span class="badge bg-success-subtle text-success rounded-pill"
+                                        data-en="Completed" data-ar="مكتمل">Completed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <div
+                        class="card border-0 shadow-sm rounded-4 p-3 px-4 custom-card d-flex flex-row justify-content-between align-items-center">
+                        <span class="fw-bold" data-en="Arabic Language" data-ar="اللغة العربية">Arabic Language</span>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2"
+                            data-en="Native / Excellent" data-ar="اللغة الأم / ممتاز">Native / Excellent</span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div
+                        class="card border-0 shadow-sm rounded-4 p-3 px-4 custom-card d-flex flex-row justify-content-between align-items-center">
+                        <span class="fw-bold" data-en="English Language" data-ar="اللغة الإنجليزية">English
+                            Language</span>
+                        <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2" data-en="Very Good"
+                            data-ar="جيد جداً">Very Good</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-5 section-alt">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+                <div class="col-lg-5">
+                    <span class="text-primary fw-bold text-uppercase small" data-en="GET IN TOUCH"
+                        data-ar="تواصل مباشر">GET IN TOUCH</span>
+                    <h2 class="fw-bold mt-1 mb-3" data-en="Contact Me" data-ar="تواصل معي">Contact Me</h2>
+                    <p class="text-muted mb-4"
+                        data-en="Have a question, project idea, or collaboration opportunity? Send me a message using the form."
+                        data-ar="هل لديك استفسار، فكرة مشروع، أو فرصة تعاون؟ يسعدني تواصلك معي عبر النموذج المرفق.">
+                        Have a question, project idea, or collaboration opportunity? Send me a message using the form.
+                    </p>
+
+                    <div class="d-flex flex-column gap-3">
+                        <div class="card border-0 shadow-sm rounded-4 p-3 custom-card">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="icon-badge"><i class="bi bi-envelope-fill"></i></div>
+                                <div>
+                                    <small class="text-muted d-block" data-en="Email Address"
+                                        data-ar="البريد الإلكتروني">Email Address</small>
+                                    <a href="mailto:abubakarmohammedbashool1@gmail.com"
+                                        class="fw-semibold text-decoration-none">
+                                        abubakarmohammedbashool1@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card border-0 shadow-sm rounded-4 p-3 custom-card">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="icon-badge"><i class="bi bi-telephone-fill"></i></div>
+                                <div>
+                                    <small class="text-muted d-block" data-en="Phone Number" data-ar="رقم الهاتف">Phone
+                                        Number</small>
+                                    <a href="tel:+967774023405" class="fw-semibold text-decoration-none" dir="ltr">
+                                        +967 774 023 405
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- نموذج التواصل مع التحقق الفوري -->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 custom-card">
+                        <form id="contact-form" novalidate>
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label fw-semibold" data-en="Full Name"
+                                    data-ar="الاسم الكامل">Full Name</label>
+                                <input type="text" class="form-control form-control-lg" id="fullName"
+                                    data-en-placeholder="Enter your full name" data-ar-placeholder="أدخل اسمك الكامل"
+                                    placeholder="Enter your full name">
+                                <div class="invalid-feedback" data-en="Please enter at least 3 characters."
+                                    data-ar="يرجى إدخال 3 أحرف على الأقل.">
+                                    Please enter at least 3 characters.
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label fw-semibold" data-en="Email Address"
+                                    data-ar="البريد الإلكتروني">Email Address</label>
+                                <input type="email" class="form-control form-control-lg" id="email"
+                                    data-en-placeholder="name@example.com" data-ar-placeholder="name@example.com"
+                                    placeholder="name@example.com">
+                                <div class="invalid-feedback" data-en="Please enter a valid email address."
+                                    data-ar="يرجى إدخال بريد إلكتروني صحيح.">
+                                    Please enter a valid email address.
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="subject" class="form-label fw-semibold" data-en="Subject"
+                                    data-ar="الموضوع">Subject</label>
+                                <input type="text" class="form-control form-control-lg" id="subject"
+                                    data-en-placeholder="Project inquiry" data-ar-placeholder="استفسار حول مشروع"
+                                    placeholder="Project inquiry">
+                                <div class="invalid-feedback" data-en="Please enter a subject (at least 4 characters)."
+                                    data-ar="يرجى إدخال موضوع الرسالة (4 أحرف على الأقل).">
+                                    Please enter a subject (at least 4 characters).
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <label for="message" class="form-label fw-semibold" data-en="Message"
+                                    data-ar="الرسالة">Message</label>
+                                <textarea class="form-control form-control-lg" id="message" rows="4"
+                                    data-en-placeholder="Write your message here..."
+                                    data-ar-placeholder="اكتب رسالتك هنا..."
+                                    placeholder="Write your message here..."></textarea>
+                                <div class="invalid-feedback" data-en="Message must be at least 10 characters long."
+                                    data-ar="يجب أن تحتوي الرسالة على 10 أحرف على الأقل.">
+                                    Message must be at least 10 characters long.
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg w-100 rounded-pill fw-semibold"
+                                data-en="Send Message" data-ar="إرسال الرسالة">
+                                Send Message
+                            </button>
+
+                            <!-- رسالة النجاح -->
+                            <div id="form-success" class="alert alert-success mt-3 d-none mb-0" role="alert"
+                                data-en="Thank you! Your message has been validated and sent successfully."
+                                data-ar="شكراً لك! تم التحقق من بياناتك وإرسال رسالتك بنجاح.">
+                                Thank you! Your message has been validated and sent successfully.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 border-top">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+            <p class="mb-0 text-muted small">
+                © 2026 <span data-en="Abubakar Mohammed Bashool. All rights reserved."
+                    data-ar="أبوبكر محمد باشعول. جميع الحقوق محفوظة.">Abubakar Mohammed Bashool. All rights
+                    reserved.</span>
+            </p>
+            <a href="#home" class="btn btn-sm btn-outline-primary rounded-pill px-3" data-en="Back to Top ↑"
+                data-ar="العودة للأعلى ↑">
+                Back to Top ↑
+            </a>
+        </div>
+    </footer>
+
+    <!-- PROJECT MODALS (الترجمة داخل HTML) -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="modalProject1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-bottom-0">
+                    <h5 class="modal-title fw-bold text-primary" data-en="Personal Portfolio Website"
+                        data-ar="موقع الملف الشخصي التفاعلي">
+                        Personal Portfolio Website
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p data-en="Developed using HTML5, CSS3, Bootstrap 5, and jQuery. It supports seamless switching between Light/Dark modes and English/Arabic RTL layouts."
+                        data-ar="تم تطوير هذا الموقع باستخدام HTML5 و CSS3 و Bootstrap 5 و jQuery، ويدعم التبديل السلس بين الوضع الليلي والنهاري واللغتين العربية والإنجليزية مع ضبط اتجاه الصفحة تلقائياً.">
+                        Developed using HTML5, CSS3, Bootstrap 5, and jQuery. It supports seamless switching between
+                        Light/Dark modes and English/Arabic RTL layouts.
+                    </p>
+                    <h6 class="fw-bold mt-3" data-en="Key Features:" data-ar="أبرز المميزات:">Key Features:</h6>
+                    <ul class="text-muted mb-0">
+                        <li data-en="Responsive Blue & White theme with Dark mode support"
+                            data-ar="تصميم متجاوب باللونين الأزرق والأبيض مع دعم الوضع الليلي">Responsive Blue &amp;
+                            White theme with Dark mode support</li>
+                        <li data-en="Interactive jQuery project filtering by category"
+                            data-ar="فلترة تفاعلية للمشاريع حسب التخصص باستخدام jQuery">Interactive jQuery project
+                            filtering by category</li>
+                        <li data-en="Real-time client-side form validation"
+                            data-ar="التحقق الفوري من صحة المدخلات في نموذج التواصل">Real-time client-side form
+                            validation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="modalProject2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-bottom-0">
+                    <h5 class="modal-title fw-bold text-primary" data-en="Student Records Manager"
+                        data-ar="نظام إدارة سجلات الطلاب">
+                        Student Records Manager
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p data-en="A desktop application built in Visual Studio using C# and ADO.NET (System.Data.SqlClient) connected to a relational SQL Server database."
+                        data-ar="تطبيق سطح مكتب تم بناؤه في بيئة Visual Studio باستخدام لغة C# وربطه بقاعدة بيانات SQL Server لإدارة شؤون الطلاب.">
+                        A desktop application built in Visual Studio using C# and ADO.NET (System.Data.SqlClient)
+                        connected to a relational SQL Server database.
+                    </p>
+                    <h6 class="fw-bold mt-3" data-en="Key Features:" data-ar="أبرز المميزات:">Key Features:</h6>
+                    <ul class="text-muted mb-0">
+                        <li data-en="Full CRUD operations (Create, Read, Update, Delete)"
+                            data-ar="تنفيذ جميع عمليات الإضافة والتعديل والحذف والاستعلام">Full CRUD operations (Create,
+                            Read, Update, Delete)</li>
+                        <li data-en="Parameterized SQL queries to prevent SQL Injection"
+                            data-ar="استخدام استعلامات SQL آمنة لحماية البيانات">Parameterized SQL queries to prevent
+                            SQL Injection</li>
+                        <li data-en="Fast search and filtering by student ID or course"
+                            data-ar="بحث سريع وتصفية حسب الرقم الجامعي أو المادة">Fast search and filtering by student
+                            ID or course</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="modalProject3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-bottom-0">
+                    <h5 class="modal-title fw-bold text-primary" data-en="Enterprise Network Simulation"
+                        data-ar="محاكاة شبكة مؤسسية متكاملة">
+                        Enterprise Network Simulation
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p data-en="Designed and tested a multi-department network topology with subnetting, inter-VLAN routing, and MikroTik router configuration."
+                        data-ar="تصميم واختبار هيكلية شبكة متعددة الأقسام مع تقسيم الشبكات الفرعية والتوجيه بين VLANs وإعداد أجهزة MikroTik.">
+                        Designed and tested a multi-department network topology with subnetting, inter-VLAN routing, and
+                        MikroTik router configuration.
+                    </p>
+                    <h6 class="fw-bold mt-3" data-en="Key Features:" data-ar="أبرز المميزات:">Key Features:</h6>
+                    <ul class="text-muted mb-0">
+                        <li data-en="IPv4 Subnetting and DHCP server setup"
+                            data-ar="تقسيم عناوين IPv4 وإعداد خادم توزيع العناوين DHCP">IPv4 Subnetting and DHCP server
+                            setup</li>
+                        <li data-en="VLAN segmentation for improved network security"
+                            data-ar="عزل الشبكات عبر VLANs لتعزيز الأمان والأداء">VLAN segmentation for improved network
+                            security</li>
+                        <li data-en="Traffic monitoring and bandwidth control via Winbox"
+                            data-ar="مراقبة حركة البيانات وتحديد السرعات عبر Winbox">Traffic monitoring and bandwidth
+                            control via Winbox</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- jQuery & Bootstrap 5 Bundle JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
